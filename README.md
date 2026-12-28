@@ -1,131 +1,99 @@
 <h1 align="center">Hi, I'm Smit Shah</h1>
-<h3 align="center">
-Building data pipelines, distributed systems, and AI infrastructure
-</h3>
 
 <p align="center">
-Data Engineering Intern @ Sigmoid Analytics · CSE @ IIIT Vadodara '26
+  <b>Data &amp; AI Engineering @ Sigmoid Analytics</b> · IIIT Vadodara CSE '26 · Bengaluru, India
 </p>
-
----
-
-<h2> 👨‍💻 About Me </h2>
-
-🎓 B.Tech in Computer Science at **IIIT Vadodara** (2022 - 2026)  
-💼 Data Engineering Intern @ **Sigmoid Analytics** · ex-**Lief Care**  
-🔭 Currently working on **PySpark pipelines**, **Airflow orchestration**, and **GenAI infrastructure**  
-💡 Interested in the stack where data engineering meets AI systems — pipelines, models, production
-
----
-
-### 🛠️ My Technical Toolkit
-
-<table align="center">
-  <tr>
-    <td valign="top" width="50%">
-      <h4>Data Engineering</h4>
-      <p align="left">
-        <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=py,kafka,docker,aws" />
-        </a>
-        <br/>
-        <sub><b>PySpark · Apache Airflow · SQL · ETL/ELT · Databricks</b></sub>
-      </p>
-    </td>
-    <td valign="top" width="50%">
-      <h4>Backend Development</h4>
-      <p align="left">
-        <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=nodejs,express,graphql,fastapi" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <h4>Databases</h4>
-      <p align="left">
-        <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis" />
-        </a>
-      </p>
-    </td>
-    <td valign="top" width="50%">
-      <h4>DevOps & Cloud</h4>
-      <p align="left">
-        <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=docker,aws,gcp,linux" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-   <td valign="top" width="100%" colspan="2">
-    <h4>AI / ML</h4>
-    <p align="center">
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch" />
-      </a>
-      <br/>
-      <sub><b>GenAI · LLM Pipelines · Oracle OCI AI · NVIDIA Deep Learning</b></sub>
-    </p>
-    </td>
-  </tr>
-</table>
-
----
-
-<h2> 💼 Experience </h2>
-
-**Data Engineering Intern @ [Sigmoid Analytics](https://www.sigmoid.com/)** · Jan 2025 – Present  
-`PySpark` `Apache Airflow` `AWS S3` `SQL`  
-- Engineering PySpark ETL pipelines for large-scale structured datasets in a production environment  
-- Designing and scheduling Airflow DAGs for multi-step ingestion and transformation workflows  
-
-**Software Developer Intern @ [Lief Care](http://home.lief.care/)** · Apr 2025 – Jul 2025  
-`Node.js` `React` `PostgreSQL` `GraphQL` `Docker` `AWS`  
-- Built healthcare dashboards and backend APIs used by nursing teams across UK facilities  
-- Automated deployments via GitHub Actions on AWS EC2/Lambda with CloudWatch monitoring  
-
----
-
-<h2> 🚀 Projects </h2>
 
 <p align="center">
-
-**[Kinetiq](https://github.com/Shahsmit075/Kinetiq)** — Distributed Ticket Booking System  
-High-throughput event-driven architecture with Kafka, polyglot persistence (PostgreSQL + MongoDB), and sub-50ms read latency.  
-![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=flat&logo=apachekafka) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat&logo=postgresql) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
-**[Koalayst](https://github.com/Shahsmit075/koalayst)** — Real-time SaaS Event Monitoring  
-Webhook-based event ingestion pipeline with Discord alerting, fine-grained filtering, and RBAC for dev teams.  
-![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat&logo=typescript) ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=nextdotjs) ![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat&logo=prisma) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat&logo=postgresql)
-
+  Building reliable data pipelines, distributed backends, and production AI retrieval systems.
 </p>
-
-<p align="right"><a href="https://github.com/Shahsmit075?tab=repositories"><sub>View all projects →</sub></a></p>
-
----
-
-## 🏆 Certifications
-
-- **Oracle Cloud Infrastructure** — AI Foundations Associate · Gen AI Professional  
-- **Amazon ML Summer School** (MLSE'24) — Machine Learning, Python  
-- **NVIDIA** — Fundamentals of Deep Learning  
-- **Google Cloud** — Cloud Skills Boost Pathway  
-
----
-
-### 📫 Let's Connect
-
-Open to **Data Engineering**, **ML Engineering**, or **AI Infrastructure** roles from 2026.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shahsmit/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://smitshah-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:dev.shahsmit@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
+---
+
+### About Me
+
+- **Currently:** Associate Software Developer @ **Sigmoid Analytics** (Bengaluru, Onsite)
+- **Previously:** Software Developer Intern @ **Lief Care** (UK, Remote)
+- **Education:** B.Tech in CSE, **IIIT Vadodara** (2022 – 2026, CGPA : 8.74) 
+- **Focus Areas:** Lakehouse & incremental data pipelines, cloud infrastructure (Terraform/Kubernetes), and production RAG data plumbing (ingestion, vector retrieval, observability)
+- **Certifications:** Snowflake SnowPro Core · Databricks Data Engineer Associate · Databricks GenAI Engineer Associate · OCI GenAI Professional
+
+---
+
+### Technical Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Data & Lakehouse** | Python · SQL · PySpark · Snowflake · Databricks · Delta Lake · Apache Airflow · Apache Kafka |
+| **AI Data Plumbing** | RAG Pipelines · ChromaDB · Qdrant · LangChain · LangGraph · Langfuse Tracing |
+| **Backend & Storage** | FastAPI · Node.js · PostgreSQL · MongoDB · Redis |
+| **Cloud & Infrastructure** | Azure (AKS) · AWS (EC2, S3, CloudWatch) · Terraform · Docker · Kubernetes · Linux · GitHub Actions |
+
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" />
+  <img src="https://skillicons.dev/icons?i=py,postgres,mongodb,redis,kafka,fastapi,docker,kubernetes,azure,aws,terraform,linux,githubactions" alt="Core Tech Stack" />
 </p>
+
+---
+
+### Experience
+
+**Sigmoid Analytics** — Bengaluru, India  
+*Associate Software Developer* · `Aug 2026 – Present`  
+*Data Engineering Intern* · `Jan 2026 – Jul 2026`  
+`Python` `FastAPI` `ChromaDB` `Langfuse` `Azure AKS` `Terraform` `Airflow` `Snowflake` `Docker`
+- Built a modular 4-component Python document-validation pipeline (PII, confidentiality, encoding, and abuse checks) with isolated unit tests, processing documents in under 30s.
+- Profiled and optimized a ChromaDB retrieval service supporting runtime-switchable model backends, adding Langfuse tracing to diagnose latency regressions and resource spikes.
+- Deployed containerized FastAPI services (5 REST endpoints) on Azure Kubernetes Service (AKS) with automated Slack/email data-quality alerting.
+- Provisioned multi-cloud infrastructure (Azure, GCP, Snowflake) via Terraform and orchestrated Airflow DAGs through a 3-stage CI/CD pipeline with automated smoke tests.
+
+**Lief Care (Yerado)** — Remote (Birmingham, UK)  
+*Software Developer Intern* · `Apr 2025 – Jul 2025`  
+`Node.js` `React` `PostgreSQL` `Docker` `AWS EC2` `GitHub Actions` `CloudWatch`
+- Built role-based clinical operations workflows (risk assessments, shift/payroll tracking, PDF incident reporting) to digitize paper processes across UK nursing facilities.
+- Containerized backend services with Docker on AWS EC2, automating deployments via GitHub Actions CI/CD with Amazon CloudWatch health monitoring.
+
+---
+
+### Featured Projects
+
+**[Kinetiq](https://github.com/Shahsmit075/Kinetiq)** — *Distributed, Event-Driven Ticket-Booking System*  
+6-service architecture using Apache Kafka, Redis distributed locking for atomic seat reservations, NGINX API gateway/rate limiting, and CQRS polyglot persistence (PostgreSQL writes + MongoDB reads) achieving sub-50ms read latency.  
+`Kafka` `PostgreSQL` `MongoDB` `Redis` `Node.js` `NGINX` `Docker`
+
+<!--
+UNCOMMENT AS YOU SHIP YOUR FLAGSHIP REPOS (Artifact #1 & Artifact #2):
+
+**[lakehouse-orders-cdc](https://github.com/Shahsmit075/lakehouse-orders-cdc)** — *Incremental Medallion Lakehouse & CDC Pipeline*
+End-to-end CDC ingestion (Kafka/Debezium -> PySpark -> Delta Lake -> Snowflake/dbt) featuring atomic SCD Type 2 MERGE, watermarked late-data DLQ routing, and documented Spark skew-mitigation benchmarks.
+`PySpark` `Delta Lake` `Kafka` `Snowflake` `dbt` `Airflow` `Terraform`
+
+**[rag-data-pipeline](https://github.com/Shahsmit075/rag-data-pipeline)** — *Production Unstructured RAG Ingestion & Eval Platform*
+Layout-aware PDF/table ingestion with incremental content-hash sync, ACL pre-filtered hybrid search (BM25 + vector + reranker), zero-downtime embedding version swaps, and automated Recall@K / faithfulness evals.
+`Python` `Qdrant` `FastAPI` `Langfuse` `Airflow` `Docker`
+-->
+
+> **Currently Building:** Expanding my public portfolio with two open-source benchmarks — an incremental **PySpark + Delta Lake CDC pipeline** (SCD Type 2, skew tuning, DQ contracts) and a **production RAG ingestion & evaluation harness** (hybrid retrieval, ACL filtering, automated evals).
+
+<p align="right"><a href="https://github.com/Shahsmit075?tab=repositories"><sub>View all repositories →</sub></a></p>
+
+---
+
+### Certifications & Achievements
+
+- **Snowflake** — SnowPro Core Certification
+- **Databricks** — Certified Data Engineer Associate · Certified Generative AI Engineer Associate
+- **Oracle Cloud Infrastructure (OCI)** — Generative AI Professional · AI Foundations Associate
+- **Amazon ML Summer School (MLSE '24)** — Selected from 85,000+ applicants nationwide
+- **Algorithmic Problem Solving** — 1,000+ DSA problems solved across LeetCode (650+) and GeeksforGeeks (350+)
